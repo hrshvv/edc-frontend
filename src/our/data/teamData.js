@@ -542,18 +542,6 @@ const teamData = [
     quote: 'Excited to be part of EDC.',
   },
   {
-    name: 'Krish Bhardwaj',
-    role: 'Events and Training Team Executive Member',
-    department: 'Events and Training Team',
-    year: 2,
-    branch: 'CSE-DS',
-    image: 'https://res.cloudinary.com/dh8cqlngr/image/upload/ar_4:5,c_fill,g_face/v1758563806/krish-bhardhwaj_xpfhce.jpg',
-    linkedin: '',
-    github: '',
-    instagram: '',
-    quote: 'Excited to be part of EDC.',
-  },
-  {
     name: 'Aayushi Pandey',
     role: 'Events and Training Team Member',
     department: 'Events and Training Team',
