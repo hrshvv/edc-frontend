@@ -387,11 +387,11 @@ const teamData = [
   },
   {
     name: 'Daksh Goyal',
-    role: 'Liaisoning Team Executive Member',
+    role: 'Liaisoning Team Co-Lead',
     department: 'Liaisoning Team',
     year: 2,
     branch: 'CSE-AIML',
-    image: 'https://res.cloudinary.com/dh8cqlngr/image/upload/ar_4:5,c_fill,g_face/v1758477946/daksh-goyal_o3qfce.png',
+    image: 'https://res.cloudinary.com/dacg1apqc/image/upload/v1793202778/WhatsApp_Image_2026-10-28_at_4.13.14_PM_1_ylhgcn.jpg',
     linkedin: 'https://www.linkedin.com/in/daksh-goyal-334830324',
     github: '',
     instagram: 'https://instagram.com/daksh._.goyal7',
