@@ -98,7 +98,7 @@ const Main = () => {
           <BurinHatch
             headline={["Think Big.", "Build Bigger."]}
             subcopy="EDC is JSS University’s student-run entrepreneurship society, fostering innovation, nurturing startups, and empowering future business leaders."
-            primaryCta={{ label: "Explore Events", onClick: () => navigate('/events') }}
+            primaryCta={{ label: "Explore Events Portal", href: "https://events.edcjssun.com/" }}
             secondaryCta={{ label: "Meet Our Team", onClick: () => navigate('/team') }}
             className="w-full"
           />
